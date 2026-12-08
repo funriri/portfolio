@@ -3,7 +3,7 @@ title: Coffee Mapping in Kenya
 category: NASA Harvest · AGU 2023
 summary: A collaborative study integrating Sentinel-1, Sentinel-2, Landsat 8 and environmental data to map coffee plantations in Kenya, achieving an overall classification accuracy of 94.48%.
 tags: [Remote sensing, GIS, Agriculture]
-image: /images/terrain.svg
+image: /images/coffee-polygons.png
 order: 4
 status: completed
 ---
