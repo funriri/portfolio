@@ -28,4 +28,4 @@ A soil map can provide an initial estimate where local measurements are sparse. 
 
 ## Published pH map
 
-The image above is the published iSDAsoil **Version 1** pH visual, credited to the iSDAsoil dataset team. Explore the [source map and data on Zenodo](https://zenodo.org/records/4220290), the [pH layer in Google Earth Engine](https://developers.google.com/earth-engine/datasets/catalog/ISDASOIL_Africa_v1_ph), or the [iSDAsoil project](https://www.isda-africa.com/isdasoil/).
+The image above is the published iSDAsoil **Version 1** pH visual, credited to the iSDAsoil dataset team. Explore the [source map and data on Zenodo](https://zenodo.org/records/4220290), [open the pH map in the Earth Engine Code Editor](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FISDASOIL%2FISDASOIL_Africa_v1_ph), see the [Earth Engine dataset documentation](https://developers.google.com/earth-engine/datasets/catalog/ISDASOIL_Africa_v1_ph), or the [iSDAsoil project](https://www.isda-africa.com/isdasoil/).
