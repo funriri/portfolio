@@ -3,7 +3,8 @@ title: Virtual Agronomist AI Chatbot
 category: AI for agriculture
 summary: An AI chatbot being developed to help small-scale farmers in Africa access tailored nutrient advice and plan their crops throughout the growing season.
 tags: [Python, PostgreSQL, Google WeatherNext, Farmer advisory]
-image: /images/grid.svg
+image: /images/virtual-agronomist-weather.jpg
+caseNote: WhatsApp screenshots from the Virtual Agronomist chatbot.
 order: 3
 status: ongoing
 ---
@@ -21,8 +22,5 @@ I also develop and maintain the chatbot’s Python scripts and PostgreSQL databa
 
 ## Progress so far
 Development is ongoing. My current contribution centers on getting the chatbot started and leading these tools. Results and impact will be added as the project progresses and evidence becomes available.
-
-## Demo and screenshots
-A demo link and screenshots will be added here. The current illustration is a placeholder, not a screenshot of the chatbot.
 
 This is a work-related project. Source code is not publicly available.

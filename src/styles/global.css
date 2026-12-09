@@ -26,3 +26,13 @@
 
 .image-isdasoil{background:white}
 .image-isdasoil img{object-fit:contain}
+
+.image-virtual-agronomist { background: var(--map); }
+.image-virtual-agronomist img {
+  display: block;
+  width: min(65%, 240px);
+  margin-inline: auto;
+  object-position: top;
+  border: 5px solid #0e1318;
+  border-radius: 20px 20px 0 0;
+}
