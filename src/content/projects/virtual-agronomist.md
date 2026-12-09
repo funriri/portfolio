@@ -36,5 +36,3 @@ Virtual Agronomist has more than one million registered farmers. The iSDA 2026 a
 | Lead farmers registered | 38,131 |
 | Emergence checks completed | 25,656 |
 | Pests and diseases identified | 11,466 |
-
-This is a work-related project. Source code is not publicly available.
