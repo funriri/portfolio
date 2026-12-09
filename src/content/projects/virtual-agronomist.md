@@ -5,7 +5,7 @@ summary: A WhatsApp chatbot that gives small-scale farmers in Africa tailored cr
 tags: [Python, PostgreSQL, Google WeatherNext, Farmer advisory]
 image: /images/virtual-agronomist-weather.jpg
 caseNote: WhatsApp screenshots from the Virtual Agronomist chatbot.
-order: 3
+order: 0
 status: ongoing
 ---
 ## The problem

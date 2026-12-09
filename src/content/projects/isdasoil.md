@@ -5,7 +5,7 @@ summary: I lead the Version 2 mapping pipeline, from adding new soil observation
 tags: [Earth Engine, Python, TensorFlow, Google Cloud]
 image: /images/isdasoil-ph.webp
 imageAlt: "Published iSDAsoil Version 1 map of predicted soil pH across Africa, with a colour legend"
-order: 0
+order: 1
 status: ongoing
 caseNote: "I lead the Version 2 mapping pipeline at iSDA. The pH map shown here is from the published Version 1 dataset."
 ---

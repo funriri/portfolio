@@ -6,7 +6,7 @@ tags: [Remote sensing, GIS, Agriculture]
 image: /images/coffee-polygons.png
 imageAlt: Digitised coffee plantation boundaries in Kenya
 caseNote: Conference poster presented at the 2023 American Geophysical Union Annual Meeting.
-order: 4
+order: 2
 status: completed
 ---
 Co-authored the conference poster **Integrating Multiple Remote Sensing Data for Coffee Mapping in Kenya**, presented at AGU 2023. The study achieved 94.48% overall classification accuracy.

@@ -5,7 +5,7 @@ summary: Using free and open-source data to explore land surface temperature dif
 tags: [Earth observation, Open data, Cropland temperature]
 image: /images/southern-africa-poster.webp
 imageAlt: "Original Southern Africa cropland temperature poster with map, country-level comparison chart, legend, and data sources"
-order: 1
+order: 3
 status: completed
 ---
 ## The challenge
