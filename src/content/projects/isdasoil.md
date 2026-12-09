@@ -26,6 +26,9 @@ I helped extract data and document the first version of iSDAsoil, a dataset of s
 
 A soil map can provide an initial estimate where local measurements are sparse. An uncertainty interval gives people using that estimate more context for deciding when they need additional evidence, such as a field sample. At iSDA, these soil predictions also underpin tools such as Virtual Agronomist.
 
-## Published pH map
+## iSDAsoil Version 1 maps in Earth Engine
 
-The image above is the published iSDAsoil **Version 1** pH visual, credited to the iSDAsoil dataset team. Explore the [source map and data on Zenodo](https://zenodo.org/records/4220290), [open the pH map in the Earth Engine Code Editor](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FISDASOIL%2FISDASOIL_Africa_v1_ph), see the [Earth Engine dataset documentation](https://developers.google.com/earth-engine/datasets/catalog/ISDASOIL_Africa_v1_ph), or the [iSDAsoil project](https://www.isda-africa.com/isdasoil/).
+- [Soil pH](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FISDASOIL%2FISDASOIL_Africa_v1_ph)
+- [Soil organic carbon](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FISDASOIL%2FISDASOIL_Africa_v1_carbon_organic)
+- [Clay content](https://code.earthengine.google.com/?scriptPath=Examples%3ADatasets%2FISDASOIL%2FISDASOIL_Africa_v1_clay_content)
+- [All iSDAsoil layers in the Earth Engine Data Catalog](https://developers.google.com/earth-engine/datasets/tags/isda)
