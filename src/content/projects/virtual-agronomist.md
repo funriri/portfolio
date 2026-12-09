@@ -22,15 +22,3 @@ Farmers register a plot and share details about their crop in WhatsApp. Virtual 
 ## My contribution
 
 I helped start development of Virtual Agronomist and contribute to tools across the chatbot. At iSDA, I lead the **weather advisory**, **Know Your Soil**, and **plant health** tools. I also build and maintain Python and PostgreSQL workflows used by the chatbot and troubleshoot application issues.
-
-## Reach and activity
-Virtual Agronomist has more than one million registered farmers. The iSDA 2026 activity overview reports:
-
-| Activity | Count |
-| --- | ---: |
-| Plots registered | 924,660 |
-| Nutrient plans delivered | 905,743 |
-| Planting dates recorded | 309,520 |
-| Lead farmers registered | 38,131 |
-| Emergence checks completed | 25,656 |
-| Pests and diseases identified | 11,466 |
