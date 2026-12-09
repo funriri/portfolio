@@ -19,8 +19,6 @@ The analysis used MODIS land surface temperature data and SPAM crop distribution
 ## What the map shows
 The poster describes higher land surface temperatures in inland areas relative to coastal regions for the comparison shown. Its map uses a blue-to-red scale to show temperature differences in cropland areas.
 
-These are comparisons between selected years; they should not on their own be interpreted as a continuous long-term trend or as a measurement of crop yield impacts.
-
 ## Competition recognition
 The entry received an **Honorable Mention** in the [Pale Blue Dot: Visualization Challenge](https://www.drivendata.org/competitions/256/pale-blue-dot/).
 
