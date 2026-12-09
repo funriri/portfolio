@@ -1,7 +1,7 @@
 ---
 title: Virtual Agronomist AI Chatbot
 category: AI for agriculture
-summary: An AI chatbot being developed to help small-scale farmers in Africa access tailored nutrient advice and plan their crops throughout the growing season.
+summary: A WhatsApp chatbot that gives small-scale farmers in Africa tailored crop and nutrient advice throughout the growing season.
 tags: [Python, PostgreSQL, Google WeatherNext, Farmer advisory]
 image: /images/virtual-agronomist-weather.jpg
 caseNote: WhatsApp screenshots from the Virtual Agronomist chatbot.
@@ -9,7 +9,7 @@ order: 3
 status: ongoing
 ---
 ## The problem
-Small-scale farmers in Africa need advice tailored to their crops and growing conditions. Virtual Agronomist AI Chatbot is being developed to support nutrient recommendations and crop planning from the beginning of the season through to the end — acting as a digital agronomist throughout the growing cycle.
+Small-scale farmers in Africa need advice tailored to their crops and growing conditions. Virtual Agronomist provides that advice through WhatsApp, from planning what to plant and how to manage soil nutrients to making weather-informed decisions and addressing plant health questions during the season.
 
 ## My contribution
 I helped initiate the chatbot’s development and lead the work on three sets of tools:
@@ -20,7 +20,7 @@ I helped initiate the chatbot’s development and lead the work on three sets of
 
 I also develop and maintain the chatbot’s Python scripts and PostgreSQL database workflows, and troubleshoot application issues as part of my work at Innovative Solutions for Decision Agriculture (iSDA).
 
-## Progress so far
-Development is ongoing. My current contribution centers on getting the chatbot started and leading these tools. Results and impact will be added as the project progresses and evidence becomes available.
+## Reach
+Virtual Agronomist is already in use and has more than one million registered farmers.
 
 This is a work-related project. Source code is not publicly available.
